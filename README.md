@@ -46,7 +46,7 @@
 
 ### 方式一：直接运行 exe（推荐普通用户）
 
-1. 到本仓库的 **Releases** 下载 `LingYongTable-v2.1.0-win64.zip`，解压后双击 `LingYongTable.exe`（也可以直接使用仓库根的 `LingYongTable.exe`）。
+1. 到本仓库的 **Releases** 下载 `LingYongTable-v2.1.0-win64.zip`，解压后双击 `LingYongTable.exe`（压缩包内附本说明与使用手册）。
 2. 首次启动会自动探测游戏安装目录（Epic 清单 → Steam 库 → 常见路径 → 磁盘扫描）；探测不到时点「浏览…」选择包含 `Demonic Mahjong.exe` 的文件夹，或把文件夹拖进窗口。
 3. 首次打开会读取一次游戏数据并生成数据库（约 7 秒）；之后启动直接读缓存。
 4. 默认进入「存档管理」页，可查看存档并编辑；顶部切到「数据库」页查询词条、导出 CSV / JSON。
