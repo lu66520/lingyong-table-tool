@@ -2,14 +2,9 @@
 
 本项目遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
-## [未发布]
-
-- **开源整理**：新增 `LICENSE`、`CONTRIBUTING.md`、`docs/USAGE.md`、`requirements.txt` / `requirements-build.txt`、`CHANGELOG.md`、`THIRD_PARTY_NOTICES.md` 与界面截图；`build.bat` 改为不依赖固定 Python 路径。
-- **测试可移植性**：存档写盘单测在临时副本中构造固定初始状态，不再依赖某一台机器上的存档内容；没有本地存档时自动跳过。
-- 文档中的本机路径、个人存档哈希已清理为通用示例。
-
 ## [2.1.0]
 
+- **开源整理**：新增 `LICENSE`（MIT）、`CONTRIBUTING.md`、`docs/USAGE.md`、`requirements.txt` / `requirements-build.txt`、`CHANGELOG.md`、`THIRD_PARTY_NOTICES.md`、Issue 模板与界面截图；`build.bat` 改为不依赖固定 Python 路径；存档写盘单测在临时副本中构造固定初始状态，没有本地存档时自动跳过；文档中的本机路径与个人存档哈希已清理。
 - **数据库扩至 9 类（1302 条）**：新增「宝牌与牌灵」`BaoLing/Individual/<id>/(Name|Description)` 共 37 条（21 个牌灵 + 16 个宝牌），纳入缓存、CSV、报告、搜索、详情与骤降护栏；数据库页新增第 10 个页签（含难度规则）。
 - **牌面绑定（修改牌灵）**：存档管理页新增「牌面绑定（牌灵 / 宝牌）」区块，读取 `WorkbenchPaiMianBindList` 并按牌面卡片展示；支持替换、移除、添加绑定，选择窗口显示数据库中文名与官方效果；只改存档里的绑定 ID，不碰游戏文件、不碰牌灵效果、不碰 `DiscoveredPaiLing / DiscoveredBaoPai` 图鉴字段；与灵俑栏共用草稿、备份与区间级写入。
 - **界面与弹窗**：顶部横排导航（存档管理 / 数据库）、「墨玉牌桌」浅色主题；新增 `dialogs.py` 统一主题弹窗替代原生 `QMessageBox`，保存成功弹窗以信息卡展示备份文件名与回滚提示。
