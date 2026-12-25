@@ -1,0 +1,3 @@
+# 打包单文件 exe 所需依赖（含运行依赖）
+-r requirements.txt
+pyinstaller>=6.0

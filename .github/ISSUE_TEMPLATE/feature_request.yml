@@ -1,0 +1,27 @@
+name: 功能建议
+description: 新功能、界面改进或新的可编辑字段建议
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决什么问题
+      description: 请描述使用场景，而不是直接跳到一个实现方案
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议的做法
+  - type: textarea
+    id: safety
+    attributes:
+      label: 是否涉及写入存档或游戏文件
+      description: 如果涉及存档字段，请说明对应的存档字段名（若知道）；请注意本工具坚持「只改存档、不改游戏文件」。
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我理解本工具只修改本地存档、不提供实时作弊或联网功能
+          required: true

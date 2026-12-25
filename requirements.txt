@@ -1,0 +1,5 @@
+# 运行依赖（源码直接运行 + 数据库 / 图标提取）
+PySide6-Essentials>=6.8,<6.13
+Pillow>=10
+pypinyin>=0.50
+UnityPy>=1.20
